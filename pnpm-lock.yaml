@@ -4,10 +4,13 @@ settings:
   autoInstallPeers: true
   excludeLinksFromLockfile: false
 
+overrides:
+  fast-xml-parser@>=5.0.0 <5.12.0: '>=5.12.0 <6'
+
 dependencies:
   0xtrails:
-    specifier: 0.8.2
-    version: 0.8.2(0xsequence@2.3.33)(@0xsequence/api@2.3.33)(@0xsequence/metadata@2.3.33)(@0xsequence/network@2.3.33)(@react-oauth/google@0.11.1)(@tanstack/react-query@5.90.5)(@types/react-dom@19.2.2)(@types/react@19.2.2)(ethers@6.15.0)(react-apple-signin-auth@1.1.2)(react-dom@19.2.0)(react@19.2.0)(typescript@5.9.3)(viem@2.40.0)(wagmi@2.18.1)
+    specifier: 0.9.6
+    version: 0.9.6(0xsequence@2.3.33)(@0xsequence/api@2.3.33)(@0xsequence/metadata@2.3.33)(@0xsequence/network@2.3.33)(@react-oauth/google@0.11.1)(@tanstack/react-query@5.90.5)(@types/react-dom@19.2.2)(@types/react@19.2.2)(ethers@6.15.0)(react-apple-signin-auth@1.1.2)(react-dom@19.2.0)(react@19.2.0)(typescript@5.9.3)(viem@2.40.0)(wagmi@2.18.1)
   '@radix-ui/react-label':
     specifier: ^2.1.7
     version: 2.1.7(@types/react-dom@19.2.2)(@types/react@19.2.2)(react-dom@19.2.0)(react@19.2.0)
@@ -118,30 +121,32 @@ packages:
       ethers: 6.15.0
     dev: false
 
-  /0xtrails@0.8.2(0xsequence@2.3.33)(@0xsequence/api@2.3.33)(@0xsequence/metadata@2.3.33)(@0xsequence/network@2.3.33)(@react-oauth/google@0.11.1)(@tanstack/react-query@5.90.5)(@types/react-dom@19.2.2)(@types/react@19.2.2)(ethers@6.15.0)(react-apple-signin-auth@1.1.2)(react-dom@19.2.0)(react@19.2.0)(typescript@5.9.3)(viem@2.40.0)(wagmi@2.18.1):
-    resolution: {integrity: sha512-PLNdchhVQVsMnJ5uaygYIwax0yA/HqKw3l1yuzQVmQwLHAY4UyMNoxXfIKfsi6d9R354VfYy9mWdvf74asxG3w==}
+  /0xtrails@0.9.6(0xsequence@2.3.33)(@0xsequence/api@2.3.33)(@0xsequence/metadata@2.3.33)(@0xsequence/network@2.3.33)(@react-oauth/google@0.11.1)(@tanstack/react-query@5.90.5)(@types/react-dom@19.2.2)(@types/react@19.2.2)(ethers@6.15.0)(react-apple-signin-auth@1.1.2)(react-dom@19.2.0)(react@19.2.0)(typescript@5.9.3)(viem@2.40.0)(wagmi@2.18.1):
+    resolution: {integrity: sha512-2PW4COc0rbgm3kRC8kUnV0bGSQMoEfmNEmJlhxW5p3nkANzV/4F8yWHY8H1RBI+CSLCbo3oBjhuT9fuA7VPkGQ==}
     requiresBuild: true
     peerDependencies:
-      '@tanstack/react-query': 5.90.3
+      '@tanstack/react-query': 5.90.9
       ethers: 6.15.0
       react: ^19.0.0
       react-dom: ^19.0.0
-      viem: 2.40.0
+      viem: 2.41.2
       wagmi: 2.18.0
     dependencies:
-      '@0xsequence/connect': 5.4.4(0xsequence@2.3.33)(@0xsequence/hooks@5.4.4)(@databeat/tracker@0.9.3)(@react-oauth/google@0.11.1)(@tanstack/react-query@5.90.5)(@types/react-dom@19.2.2)(@types/react@19.2.2)(ethers@6.15.0)(react-apple-signin-auth@1.1.2)(react-dom@19.2.0)(react@19.2.0)(viem@2.40.0)(wagmi@2.18.1)
+      '@0xsequence/connect': 5.4.4(0xsequence@2.3.33)(@0xsequence/hooks@5.4.4)(@databeat/tracker@0.9.3)(@emotion/is-prop-valid@1.4.0)(@react-oauth/google@0.11.1)(@tanstack/react-query@5.90.5)(@types/react-dom@19.2.2)(@types/react@19.2.2)(ethers@6.15.0)(react-apple-signin-auth@1.1.2)(react-dom@19.2.0)(react@19.2.0)(viem@2.40.0)(wagmi@2.18.1)
       '@0xsequence/hooks': 5.4.4(@0xsequence/api@2.3.33)(@0xsequence/indexer@3.0.0-beta.4)(@0xsequence/metadata@2.3.33)(@0xsequence/network@2.3.33)(@tanstack/react-query@5.90.5)(react-dom@19.2.0)(react@19.2.0)(viem@2.40.0)
       '@0xsequence/indexer': 3.0.0-beta.4
-      '@0xsequence/wallet-primitives': 0.0.0-20251021104024(typescript@5.9.3)
-      '@0xtrails/api': 0.8.1
+      '@0xsequence/wallet-primitives': 3.0.0-beta.4(typescript@5.9.3)
+      '@0xtrails/api': 0.9.4
       '@databeat/tracker': 0.9.3
+      '@emotion/is-prop-valid': 1.4.0
       '@radix-ui/react-tooltip': 1.2.8(@types/react-dom@19.2.2)(@types/react@19.2.2)(react-dom@19.2.0)(react@19.2.0)
       '@tanstack/react-query': 5.90.5(react@19.2.0)
+      '@tanstack/react-query-persist-client': 5.108.4(@tanstack/react-query@5.90.5)(@types/react@19.2.2)(react@19.2.0)
       buffer: 6.0.3
       ethers: 6.15.0
       lucide-react: 0.545.0(react@19.2.0)
-      motion: 12.23.24(react-dom@19.2.0)(react@19.2.0)
-      ox: 0.9.14(typescript@5.9.3)(zod@4.1.12)
+      motion: 12.23.24(@emotion/is-prop-valid@1.4.0)(react-dom@19.2.0)(react@19.2.0)
+      ox: 0.9.17(typescript@5.9.3)
       qrcode: 1.5.4
       react: 19.2.0
       react-dom: 19.2.0(react@19.2.0)
@@ -152,7 +157,6 @@ packages:
       - '@0xsequence/api'
       - '@0xsequence/metadata'
       - '@0xsequence/network'
-      - '@emotion/is-prop-valid'
       - '@react-oauth/google'
       - '@types/react'
       - '@types/react-dom'
@@ -207,7 +211,7 @@ packages:
       ethers: 6.15.0
     dev: false
 
-  /@0xsequence/connect@5.4.4(0xsequence@2.3.33)(@0xsequence/hooks@5.4.4)(@databeat/tracker@0.9.3)(@react-oauth/google@0.11.1)(@tanstack/react-query@5.90.5)(@types/react-dom@19.2.2)(@types/react@19.2.2)(ethers@6.15.0)(react-apple-signin-auth@1.1.2)(react-dom@19.2.0)(react@19.2.0)(viem@2.40.0)(wagmi@2.18.1):
+  /@0xsequence/connect@5.4.4(0xsequence@2.3.33)(@0xsequence/hooks@5.4.4)(@databeat/tracker@0.9.3)(@emotion/is-prop-valid@1.4.0)(@react-oauth/google@0.11.1)(@tanstack/react-query@5.90.5)(@types/react-dom@19.2.2)(@types/react@19.2.2)(ethers@6.15.0)(react-apple-signin-auth@1.1.2)(react-dom@19.2.0)(react@19.2.0)(viem@2.40.0)(wagmi@2.18.1):
     resolution: {integrity: sha512-AVus4NHk2qzzz3vO5D6NbpMWjF5OPETmUiatWK42cIcv4kLRtnOQgGpXFKlxLJibVcQ8WtHhdTcmKASxQ56/Ww==}
     peerDependencies:
       0xsequence: '>= 2.3.23'
@@ -242,7 +246,7 @@ packages:
       clsx: 2.1.1
       ethers: 6.15.0
       fuse.js: 7.1.0
-      motion: 12.23.24(react-dom@19.2.0)(react@19.2.0)
+      motion: 12.23.24(@emotion/is-prop-valid@1.4.0)(react-dom@19.2.0)(react@19.2.0)
       react: 19.2.0
       react-apple-signin-auth: 1.1.2(react-dom@19.2.0)(react@19.2.0)
       react-dom: 19.2.0(react@19.2.0)
@@ -290,7 +294,7 @@ packages:
       '@radix-ui/react-visually-hidden': 1.2.3(@types/react-dom@19.2.2)(@types/react@19.2.2)(react-dom@19.2.0)(react@19.2.0)
       class-variance-authority: 0.7.1
       clsx: 2.1.1
-      motion: 12.23.24(react-dom@19.2.0)(react@19.2.0)
+      motion: 12.23.24(@emotion/is-prop-valid@1.4.0)(react-dom@19.2.0)(react@19.2.0)
       react: 19.2.0
       react-dom: 19.2.0(react@19.2.0)
       react-hook-form: 7.65.0(react@19.2.0)
@@ -467,10 +471,10 @@ packages:
       - aws-crt
     dev: false
 
-  /@0xsequence/wallet-primitives@0.0.0-20251021104024(typescript@5.9.3):
-    resolution: {integrity: sha512-E+YdOpXHTFD1VOxLiTE/cFbRakChfYXF4nJTJinpkclS/SrbDuScf4noa0ZtW8yoiEzeHHUC1wzRc3FMKm77VQ==}
+  /@0xsequence/wallet-primitives@3.0.0-beta.4(typescript@5.9.3):
+    resolution: {integrity: sha512-RfRf6GlxU+QvHeAPEHq+Z961ayEm0TmAdaI9R9pmrj5YsR/ZPqb+XsARC3OlB5dnwiOCwjZQpVyA3wqgI8XCRQ==}
     dependencies:
-      ox: 0.7.2(typescript@5.9.3)
+      ox: 0.9.17(typescript@5.9.3)
     transitivePeerDependencies:
       - typescript
       - zod
@@ -490,8 +494,8 @@ packages:
       ethers: 6.15.0
     dev: false
 
-  /@0xtrails/api@0.8.1:
-    resolution: {integrity: sha512-qcZZoF8TtazX2lf2nL/PmWeXOp+3H4qo4UzeM5o2egtS/RZrir7nXw8fZq4VfzlgWFfSDrG4zGOivLby5pFThw==}
+  /@0xtrails/api@0.9.4:
+    resolution: {integrity: sha512-xago2AZkCSn7xaQMVqCgTrmCkqkGizWGLpDG0t/ZNRpr/k41GM3cU6dQmlHrwzzT3F/koVvxVLzdp5Bq78QSXA==}
     dev: false
 
   /@adraffy/ens-normalize@1.10.1:
@@ -936,7 +940,7 @@ packages:
     engines: {node: '>=18.0.0'}
     dependencies:
       '@smithy/types': 4.8.1
-      fast-xml-parser: 5.2.5
+      fast-xml-parser: 5.12.1
       tslib: 2.8.1
     dev: false
 
@@ -1255,6 +1259,16 @@ packages:
 
   /@emotion/hash@0.9.2:
     resolution: {integrity: sha512-MyqliTZGuOm3+5ZRSaaBGP3USLw6+EGykkwZns2EPC5g8jJ4z9OrdZY9apkl3+UP9+sdz76YYkwCKP5gh8iY3g==}
+    dev: false
+
+  /@emotion/is-prop-valid@1.4.0:
+    resolution: {integrity: sha512-QgD4fyscGcbbKwJmqNvUMSE02OsHUa+lAWKdEUIJKgqe5IwRSKd7+KhibEWdaKwgjLj0DRSHA9biAIqGBk05lw==}
+    dependencies:
+      '@emotion/memoize': 0.9.0
+    dev: false
+
+  /@emotion/memoize@0.9.0:
+    resolution: {integrity: sha512-30FAj7/EoJ5mwVPOWhAyCX+FPfMDrVecJAM+Iw9NRoSl4BBAQeqj4cApHHUXOVvIPgLVDsCFoz/hGD+5QQD1GQ==}
     dev: false
 
   /@esbuild/aix-ppc64@0.21.5:
@@ -2018,6 +2032,10 @@ packages:
   /@noble/hashes@1.8.0:
     resolution: {integrity: sha512-jCs9ldd7NwzpgXDIf6P3+NrHh9/sD6CQdxHyjQI+h/6rDNo88ypBxxz45UDuZHz9r3tNz7N/VInSVoVdtXEI4A==}
     engines: {node: ^14.21.3 || >=16}
+    dev: false
+
+  /@nodable/entities@3.1.0:
+    resolution: {integrity: sha512-LsS/DjHr+uDM647Gru/cA8+J3a3HfhttwCKLyuoyN7yXTFCxKBtSgMQBvrW9yNPa2/zDRUNuGPaH5QUFoa4arQ==}
     dev: false
 
   /@parcel/watcher-android-arm64@2.5.1:
@@ -3826,6 +3844,9 @@ packages:
   /@smithy/smithy-client@4.9.2:
     resolution: {integrity: sha512-gZU4uAFcdrSi3io8U99Qs/FvVdRxPvIMToi+MFfsy/DN9UqtknJ1ais+2M9yR8e0ASQpNmFYEKeIKVcMjQg3rg==}
     engines: {node: '>=18.0.0'}
+    deprecated: |-
+      Deprecated due to a bug in custom logger data redaction. Upgrade to the latest version. If you used a custom logger with
+        this version, review your logs and rotate any credentials or other secrets. See https://github.com/aws/aws-sdk-js-v3/issues/8393.
     dependencies:
       '@smithy/core': 3.17.2
       '@smithy/middleware-endpoint': 4.3.6
@@ -4794,8 +4815,34 @@ packages:
       tailwindcss: 4.1.16
     dev: true
 
+  /@tanstack/query-core@5.108.4:
+    resolution: {integrity: sha512-2Ks5dlLWz4eXJrthOyG0qW3SLt3xx0RrQmAmN0rnmogiaaOYuWiAe6HAm9KE2b2v8nig+vraNz8fsfZ6fF6zFg==}
+    dev: false
+
   /@tanstack/query-core@5.90.5:
     resolution: {integrity: sha512-wLamYp7FaDq6ZnNehypKI5fNvxHPfTYylE0m/ZpuuzJfJqhR5Pxg9gvGBHZx4n7J+V5Rg5mZxHHTlv25Zt5u+w==}
+    dev: false
+
+  /@tanstack/query-persist-client-core@5.108.4:
+    resolution: {integrity: sha512-ZsATTbw5zRsbjobn2s24TA8v4WhPVz2X5X8d4F3ws+H3DmygPQx3JUOg4W8ym6RbLPd7JXgCzYTOaMlAbfcKXA==}
+    dependencies:
+      '@tanstack/query-core': 5.108.4
+    dev: false
+
+  /@tanstack/react-query-persist-client@5.108.4(@tanstack/react-query@5.90.5)(@types/react@19.2.2)(react@19.2.0):
+    resolution: {integrity: sha512-q4C5sYcIH7JImZfL9fbhumwKFkHS51cEZWyGcuPTDPfwF74s3OQmoOzidkuu1ywmPr1EYqvrQiXPqyc0sh36cg==}
+    peerDependencies:
+      '@tanstack/react-query': ^5.108.4
+      '@types/react': ^18 || ^19
+      react: ^18 || ^19
+    peerDependenciesMeta:
+      '@types/react':
+        optional: true
+    dependencies:
+      '@tanstack/query-persist-client-core': 5.108.4
+      '@tanstack/react-query': 5.90.5(react@19.2.0)
+      '@types/react': 19.2.2
+      react: 19.2.0
     dev: false
 
   /@tanstack/react-query@5.90.5(react@19.2.0):
@@ -5865,6 +5912,10 @@ packages:
       picomatch: 2.3.1
     dev: false
 
+  /anynum@1.0.1:
+    resolution: {integrity: sha512-N6//FLET/tXYNM/F6ABca1oH6fWB+KlTt909Le28WMDBk8oaT4vY17DCrwg2MvmuqUKt3Ni4N5dGJ/EoBgcO6A==}
+    dev: false
+
   /argparse@2.0.1:
     resolution: {integrity: sha512-8+9WqebbFzpX9OR+Wa6O29asIogeRMzcGtAINdpMHHyAg10f05aSFVBbcEqGf/PXw1EjAZ+q2/bEBg3DvurK3Q==}
     dev: true
@@ -6706,11 +6757,23 @@ packages:
     resolution: {integrity: sha512-wpYMUmFu5f00Sm0cj2pfivpmawLZ0NKdviQ4w9zJeR8JVtOpOxHmLaJuj0vxvGqMJQWyP/COUkF75/57OKyRag==}
     dev: false
 
-  /fast-xml-parser@5.2.5:
-    resolution: {integrity: sha512-pfX9uG9Ki0yekDHx2SiuRIyFdyAr1kMIMitPvb0YBo8SUfKvia7w7FIyd/l6av85pFYRhZscS75MwMnbvY+hcQ==}
+  /fast-xml-builder@1.3.2:
+    resolution: {integrity: sha512-OX91VSlShLPDgRZV7tk/YQ4l8tT75QziF5Ixg8g4PFbCVPjuTWwN+yQfAxLJ0dufJpprdOd6HlM74Jhd39TcBQ==}
+    dependencies:
+      path-expression-matcher: 1.6.2
+      xml-naming: 0.3.1
+    dev: false
+
+  /fast-xml-parser@5.12.1:
+    resolution: {integrity: sha512-wR8dO/fx+z8C5exuem1e7BKOWvjsuzvjS/tvA/Xu3Z1zQqJGcXrPzXbcAiaMgp2KjreEROcTkmnnisrcmJ2hYQ==}
     hasBin: true
     dependencies:
-      strnum: 2.1.1
+      '@nodable/entities': 3.1.0
+      fast-xml-builder: 1.3.2
+      is-unsafe: 2.0.3
+      path-expression-matcher: 1.6.2
+      strnum: 2.5.1
+      xml-naming: 0.3.1
     dev: false
 
   /fastestsmallesttextencoderdecoder@1.0.22:
@@ -6792,7 +6855,7 @@ packages:
       mime-types: 2.1.35
     dev: false
 
-  /framer-motion@12.23.24(react-dom@19.2.0)(react@19.2.0):
+  /framer-motion@12.23.24(@emotion/is-prop-valid@1.4.0)(react-dom@19.2.0)(react@19.2.0):
     resolution: {integrity: sha512-HMi5HRoRCTou+3fb3h9oTLyJGBxHfW+HnNE25tAXOvVx/IvwMHK0cx7IR4a2ZU6sh3IX1Z+4ts32PcYBOqka8w==}
     peerDependencies:
       '@emotion/is-prop-valid': '*'
@@ -6806,6 +6869,7 @@ packages:
       react-dom:
         optional: true
     dependencies:
+      '@emotion/is-prop-valid': 1.4.0
       motion-dom: 12.23.23
       motion-utils: 12.23.6
       react: 19.2.0
@@ -7064,6 +7128,10 @@ packages:
     engines: {node: '>= 0.4'}
     dependencies:
       which-typed-array: 1.1.19
+    dev: false
+
+  /is-unsafe@2.0.3:
+    resolution: {integrity: sha512-ZBllczCCO267vgdFb6Tq3pv+LhHaCiGMdr+ZsuL+OopruAg7S+3ZDs1vD0RPC0uSrkjzbraxaGjtX1YBxjPeFQ==}
     dev: false
 
   /isarray@1.0.0:
@@ -7479,7 +7547,7 @@ packages:
     resolution: {integrity: sha512-eAWoPgr4eFEOFfg2WjIsMoqJTW6Z8MTUCgn/GZ3VRpClWBdnbjryiA3ZSNLyxCTmCQx4RmYX6jX1iWHbenUPNQ==}
     dev: false
 
-  /motion@12.23.24(react-dom@19.2.0)(react@19.2.0):
+  /motion@12.23.24(@emotion/is-prop-valid@1.4.0)(react-dom@19.2.0)(react@19.2.0):
     resolution: {integrity: sha512-Rc5E7oe2YZ72N//S3QXGzbnXgqNrTESv8KKxABR20q2FLch9gHLo0JLyYo2hZ238bZ9Gx6cWhj9VO0IgwbMjCw==}
     peerDependencies:
       '@emotion/is-prop-valid': '*'
@@ -7493,7 +7561,8 @@ packages:
       react-dom:
         optional: true
     dependencies:
-      framer-motion: 12.23.24(react-dom@19.2.0)(react@19.2.0)
+      '@emotion/is-prop-valid': 1.4.0
+      framer-motion: 12.23.24(@emotion/is-prop-valid@1.4.0)(react-dom@19.2.0)(react@19.2.0)
       react: 19.2.0
       react-dom: 19.2.0(react@19.2.0)
       tslib: 2.8.1
@@ -7655,8 +7724,8 @@ packages:
       - zod
     dev: false
 
-  /ox@0.7.2(typescript@5.9.3):
-    resolution: {integrity: sha512-JJHxdef3KqwQ8xW9H+UVLWaQiCUh/DeFN/Ii65XwbHTvSuXZveihTV2gs9hhLw5XEWPBrcH7sQBM0rqG7/QurQ==}
+  /ox@0.9.14(typescript@5.9.3)(zod@4.1.12):
+    resolution: {integrity: sha512-lxZYCzGH00WtIPPrqXCrbSW/ZiKjigfII6R0Vu1eH2GpobmcwVheiivbCvsBZzmVZcNpwkabSamPP+ZNtdnKIQ==}
     peerDependencies:
       typescript: '>=5.4.0'
     peerDependenciesMeta:
@@ -7665,7 +7734,7 @@ packages:
     dependencies:
       '@adraffy/ens-normalize': 1.11.1
       '@noble/ciphers': 1.3.0
-      '@noble/curves': 1.9.7
+      '@noble/curves': 1.9.1
       '@noble/hashes': 1.8.0
       '@scure/bip32': 1.7.0
       '@scure/bip39': 1.6.0
@@ -7676,8 +7745,8 @@ packages:
       - zod
     dev: false
 
-  /ox@0.9.14(typescript@5.9.3)(zod@4.1.12):
-    resolution: {integrity: sha512-lxZYCzGH00WtIPPrqXCrbSW/ZiKjigfII6R0Vu1eH2GpobmcwVheiivbCvsBZzmVZcNpwkabSamPP+ZNtdnKIQ==}
+  /ox@0.9.17(typescript@5.9.3):
+    resolution: {integrity: sha512-rKAnhzhRU3Xh3hiko+i1ZxywZ55eWQzeS/Q4HRKLx2PqfHOolisZHErSsJVipGlmQKHW5qwOED/GighEw9dbLg==}
     peerDependencies:
       typescript: '>=5.4.0'
     peerDependenciesMeta:
@@ -7803,6 +7872,11 @@ packages:
   /path-exists@4.0.0:
     resolution: {integrity: sha512-ak9Qy5Q7jYb2Wwcey5Fpvg2KoAc/ZIhLSLOSBmRmygPsGwkVVt0fZa0qrtMz+m6tJTAHfZQ8FnmB4MG4LWy7/w==}
     engines: {node: '>=8'}
+
+  /path-expression-matcher@1.6.2:
+    resolution: {integrity: sha512-enSlaiat05iasnzmgNxRj8reFdj3puY2QpNgP1aPIaVfT6nn9ICuPoFlKHk8EN22HcwewshO+mN2DGbkCEOtqQ==}
+    engines: {node: '>=14.0.0'}
+    dev: false
 
   /path-key@3.1.1:
     resolution: {integrity: sha512-ojmeN0qd+y0jszEtoY48r0Peq5dwMEkIlCOu6Q5f41lfkswXuKtYrhgoTpLnyIcHm24Uhqx+5Tqm2InSwLhE6Q==}
@@ -8429,8 +8503,10 @@ packages:
     engines: {node: '>=8'}
     dev: true
 
-  /strnum@2.1.1:
-    resolution: {integrity: sha512-7ZvoFTiCnGxBtDqJ//Cu6fWtZtc7Y3x+QOirG15wztbdngGSkht27o2pyGWrVy0b4WAy3jbKmnoK6g5VlVNUUw==}
+  /strnum@2.5.1:
+    resolution: {integrity: sha512-UM4nTLWzQiDBseVxUGxN0wJzIk0UU89Qi7pKXz9qISo+lhviJikTuikBsK/oFRlpvYHvSdz0TVoLyQ+sEpYwxA==}
+    dependencies:
+      anynum: 1.0.1
     dev: false
 
   /superstruct@1.0.4:
@@ -8725,6 +8801,7 @@ packages:
 
   /uuid@10.0.0:
     resolution: {integrity: sha512-8XkAphELsDnEGrDxUOHB3RGvXz6TeuYSGEZBOjtTtPm2lwhGBjLgOzLHB63IUWfBpNucQjND6d3AOudO+H3RWQ==}
+    deprecated: uuid@10 and below is no longer supported.  For ESM codebases, update to uuid@latest.  For CommonJS codebases, use uuid@11 (but be aware this version will likely be deprecated in 2028).
     hasBin: true
     dev: false
 
@@ -9047,6 +9124,11 @@ packages:
     dependencies:
       bufferutil: 4.0.9
       utf-8-validate: 5.0.10
+    dev: false
+
+  /xml-naming@0.3.1:
+    resolution: {integrity: sha512-EJ9yNAfjrIz2z7chbVlj4CD3HkPxXNPD6U6LzhKEfIFlRmEHtl7CN6C0qdPGL4hplTuj2wePPgIZN8aklE/2Og==}
+    engines: {node: '>=16.0.0'}
     dev: false
 
   /xmlhttprequest-ssl@2.1.2:
