@@ -8,6 +8,7 @@ overrides:
   fast-xml-parser@>=5.0.0 <5.12.0: '>=5.12.0 <6'
   '@walletconnect/utils@>=2.0.0 <2.22.0': 2.22.4
   ws@>=8.0.0 <8.23.0: ^8.23.0
+  es-toolkit@>=1.26.0 <1.53.1: ^1.53.1
 
 dependencies:
   0xtrails:
@@ -4844,7 +4845,7 @@ packages:
       '@walletconnect/types': 2.21.0
       '@walletconnect/utils': 2.22.4(typescript@5.9.3)
       '@walletconnect/window-getters': 1.0.1
-      es-toolkit: 1.33.0
+      es-toolkit: 1.54.0
       events: 3.3.0
       uint8arrays: 3.1.0
     transitivePeerDependencies:
@@ -4891,7 +4892,7 @@ packages:
       '@walletconnect/types': 2.21.1
       '@walletconnect/utils': 2.22.4(typescript@5.9.3)
       '@walletconnect/window-getters': 1.0.1
-      es-toolkit: 1.33.0
+      es-toolkit: 1.54.0
       events: 3.3.0
       uint8arrays: 3.1.0
     transitivePeerDependencies:
@@ -5290,7 +5291,7 @@ packages:
       '@walletconnect/sign-client': 2.21.0(typescript@5.9.3)
       '@walletconnect/types': 2.21.0
       '@walletconnect/utils': 2.22.4(typescript@5.9.3)
-      es-toolkit: 1.33.0
+      es-toolkit: 1.54.0
       events: 3.3.0
     transitivePeerDependencies:
       - '@azure/app-configuration'
@@ -5333,7 +5334,7 @@ packages:
       '@walletconnect/sign-client': 2.21.1(typescript@5.9.3)
       '@walletconnect/types': 2.21.1
       '@walletconnect/utils': 2.22.4(typescript@5.9.3)
-      es-toolkit: 1.33.0
+      es-toolkit: 1.54.0
       events: 3.3.0
     transitivePeerDependencies:
       - '@azure/app-configuration'
@@ -6081,8 +6082,8 @@ packages:
       hasown: 2.0.4
     dev: false
 
-  /es-toolkit@1.33.0:
-    resolution: {integrity: sha512-X13Q/ZSc+vsO1q600bvNK4bxgXMkHcf//RxCmYDaRY5DAcT+eoXjY5hoAPGMdRnWQjvyLEcyauG3b6hz76LNqg==}
+  /es-toolkit@1.54.0:
+    resolution: {integrity: sha512-FJGi3boRWj37yPXkjLxSJnz0NZoDrBZbmWFz1EBu4bi57oeiOubUrucPwm4TEF4z5G4RIfD28utqMrXa/evTNQ==}
     dev: false
 
   /esbuild@0.25.12:
